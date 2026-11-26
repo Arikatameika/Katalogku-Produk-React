@@ -1,0 +1,82 @@
+.control-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.control-inline {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.control-inline .control-label {
+  white-space: nowrap;
+}
+
+.control-inline .control-input {
+  min-width: 190px;
+}
+
+.control-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.85rem;
+  display: inline-flex;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.control-input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.65rem 0.85rem;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.control-input.has-icon {
+  padding-left: 2.45rem;
+}
+
+.control-select {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.control-input:focus {
+  outline: none;
+  background-color: var(--surface);
+  border-color: var(--accent-terra);
+  box-shadow: 0 0 0 3px rgba(232, 93, 42, 0.12);
+}
+
+@media (max-width: 560px) {
+  .control-inline {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .control-inline .control-input {
+    min-width: 0;
+  }
+}

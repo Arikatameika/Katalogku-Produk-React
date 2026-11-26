@@ -1,0 +1,27 @@
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  background-color: var(--surface-soft);
+  padding-block: 1.4rem;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.footer-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
